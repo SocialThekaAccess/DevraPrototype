@@ -18,6 +18,7 @@ import houUnwalledHero from "../assets/projects/Unwalledimageproject.webp";
 import comDevraArchHero from "../assets/projects/DevraArchitects.png";
 import comFortofinoHero from "../assets/projects/com-fortofino-1.avif";
 const comTallTreeManaliHero = "/assets/projects/TheManaliTreeHeroimg.png";
+const comTallTreeManaliCard = "/assets/projects/TallTreeManaliProjImg.png";
 const comParkQueenHero = "/assets/TheQueenPrkHome.png";
 const comYorkBuildersHero = "/assets/projects/YORKBUILDERSHomeimg.png";
 const comYorkBuildersMobileHero = "/assets/YORKBUILDERSMobilerisHero.png";
@@ -254,6 +255,9 @@ export const PROJECT_CARDS: ProjectCard[] = [
     location: "Manali",
     year: "2025",
     heroImage: comTallTreeManaliHero,
+    cardImage: comTallTreeManaliCard,
+    // FIX: poori image dikhegi, koi side se cut nahi; bachi jagah mirror se bhar jayegi
+    cardMirror: true,
   },
   {
     id: "the-park-queen",
