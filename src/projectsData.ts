@@ -75,35 +75,6 @@ export interface ProjectCard {
 
 export const PROJECT_CARDS: ProjectCard[] = [
   {
-    id: "3p-mdc-panchkula",
-    title: "3P MDC Panchkula",
-    category: "Residential",
-    location: "3P MDC Panchkula",
-    year: "2026",
-    heroImage: hou3PMDCHero,
-    mobileHeroImage: hou3PMDCHeroMobile,
-    // FIX: card pe portrait wali image (poori width dikhti hai) -> koi side se cut nahi, koi khaali jagah nahi
-    cardImage: hou3PMDCHeroMobile,
-    cardPosition: "center center",
-  },
-  {
-    id: "panchkula-housing",
-    title: "Panchkula Housing",
-    category: "Housing",
-    location: "Panchkula",
-    year: "2021",
-    heroImage: panchkulaHero,
-  },
-  {
-    id: "villa-303",
-    title: "Villa 303",
-    category: "Residential",
-    location: "PH-1 Cassia, New Chandigarh",
-    year: "2023",
-    heroImage: resVilla303Hero,
-    mobileHeroImage: resVilla303HeroMobile,
-  },
-  {
     id: "villa-361",
     title: "Villa 361",
     category: "Residential",
@@ -136,6 +107,35 @@ export const PROJECT_CARDS: ProjectCard[] = [
     year: "2026",
     heroImage: houUnwalledHero,
     mobileHeroImage: houUnwalledHeroMobile,
+  },
+  {
+    id: "villa-303",
+    title: "Villa 303",
+    category: "Residential",
+    location: "PH-1 Cassia, New Chandigarh",
+    year: "2023",
+    heroImage: resVilla303Hero,
+    mobileHeroImage: resVilla303HeroMobile,
+  },
+  {
+    id: "3p-mdc-panchkula",
+    title: "3P MDC Panchkula",
+    category: "Residential",
+    location: "3P MDC Panchkula",
+    year: "2026",
+    heroImage: hou3PMDCHero,
+    mobileHeroImage: hou3PMDCHeroMobile,
+    // FIX: card pe portrait wali image (poori width dikhti hai) -> koi side se cut nahi, koi khaali jagah nahi
+    cardImage: hou3PMDCHeroMobile,
+    cardPosition: "center center",
+  },
+  {
+    id: "panchkula-housing",
+    title: "Panchkula Housing",
+    category: "Housing",
+    location: "Panchkula",
+    year: "2021",
+    heroImage: panchkulaHero,
   },
   {
     id: "maison-elan",
