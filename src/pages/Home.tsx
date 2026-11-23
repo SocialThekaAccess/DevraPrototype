@@ -362,11 +362,11 @@ export default function Home({ onNavigate, onSelectProject }: HomeProps) {
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {/* Featured Projects: Maison Élan, Villa 303, Villa 361, Unwalled, Villa 58, Panchkula Housing */}
+            {/* Featured Projects: Villa 361, Villa 303, Maison Élan, Unwalled, Villa 58, Panchkula Housing */}
             {PROJECT_CARDS.filter(p =>
-              ['maison-elan', 'villa-303', 'villa-361', 'unwalled-housing', 'villa-58', 'panchkula-housing'].includes(p.id)
+              ['villa-361', 'villa-303', 'maison-elan', 'unwalled-housing', 'villa-58', 'panchkula-housing'].includes(p.id)
             ).sort((a, b) => {
-              const order = ['maison-elan', 'villa-303', 'villa-361', 'unwalled-housing', 'villa-58', 'panchkula-housing'];
+              const order = ['villa-361', 'villa-303', 'maison-elan', 'unwalled-housing', 'villa-58', 'panchkula-housing'];
               return order.indexOf(a.id) - order.indexOf(b.id);
             }).map((project) => (
               <motion.div
