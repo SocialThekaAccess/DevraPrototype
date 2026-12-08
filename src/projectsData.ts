@@ -71,6 +71,15 @@ export interface ProjectCard {
 
 export const PROJECT_CARDS: ProjectCard[] = [
   {
+    id: "saurabh-gupta-residential",
+    title: "Saurabh Gupta Residential",
+    category: "Residential",
+    location: "Rohtak",
+    year: "2025",
+    heroImage: resSaurabhGuptaHero,
+    mobileHeroImage: resSaurabhGuptaHeroMobile,
+  },
+  {
     id: "villa-361",
     title: "Villa 361",
     category: "Residential",
@@ -203,15 +212,6 @@ export const PROJECT_CARDS: ProjectCard[] = [
     heroImage: resMinzsHero,
     mobileHeroImage: resMinzsHeroMobile,
     cardPosition: "center center",
-  },
-  {
-    id: "saurabh-gupta-residential",
-    title: "Saurabh Gupta Residential",
-    category: "Residential",
-    location: "Rohtak",
-    year: "2025",
-    heroImage: resSaurabhGuptaHero,
-    mobileHeroImage: resSaurabhGuptaHeroMobile,
   },
   {
     id: "oakwood-school",
