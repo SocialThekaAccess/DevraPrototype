@@ -50,7 +50,7 @@ const resVilla303HeroMobile = P + "Villa303Risponsiveimg.webp";
 const houSansargHeroMobile = P + "SansargMobileviewimg.png";
 const resSaurabhGuptaHeroMobile = P + "SaurabhGuptaResidentialHeroMobile.png";
 const comParkQueenHeroMobile = P + "TheParkQueenMobileRisponsiveImage.png";
-const schJpHeroMobile = P + "J PInternationalMobilerisponsiveImage.png";
+const schJpHeroMobile = P + "JPInternationalMobilerisponsiveImage.png";
 
 export interface ProjectCard {
   id: string;
