@@ -119,13 +119,16 @@ export default function ProjectDetail({ project, onNavigate, onSelectProject, ca
   // Find adjacent projects for navigation based on current category filter
   // Agar category filter hai (Residential, Commercial, etc.) to sirf usi category ke projects dikhe
   // Agar "All" ya koi filter nahi to saare projects dikhe
-  const filteredProjects = category && category !== "All"
-    ? PROJECTS.filter((p) => p.category === category)
-    : PROJECTS;
+  // Projects page par jo filter chuna tha, usi category mein Previous/Next chale
+  const activeCategory = sessionStorage.getItem("lastProjectCategory") || category || "All";
+  const categoryList = PROJECT_CARDS.filter((p) => p.category === activeCategory);
+  // "All" ho, ya yeh project us category mein na ho, to poori list
+  const filteredProjects = categoryList.some((p) => p.id === project.id) ? categoryList : PROJECT_CARDS;
 
   const currentIndex = filteredProjects.findIndex((p) => p.id === project.id);
-  const prevProject = currentIndex > 0 ? filteredProjects[currentIndex - 1] : filteredProjects[filteredProjects.length - 1];
-  const nextProject = currentIndex < filteredProjects.length - 1 ? filteredProjects[currentIndex + 1] : filteredProjects[0];
+  const total = filteredProjects.length;
+  const prevProject = filteredProjects[(currentIndex - 1 + total) % total];
+  const nextProject = filteredProjects[(currentIndex + 1) % total];
 
   const handleNavigateToProject = (id: string) => {
     onSelectProject(id);

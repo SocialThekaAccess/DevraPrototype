@@ -359,13 +359,18 @@ export default function ProjectDetailPage({
 
       {/* Project Navigation - Next/Previous */}
       {(() => {
-        // Use PROJECT_CARDS for navigation order (matches projects listing page)
-        const currentProject = PROJECT_CARDS.find((p) => p.title === title)
-        if (!currentProject) return null
+        // Projects page par jo filter chuna tha, usi category mein Previous/Next chale
+        const activeCategory = sessionStorage.getItem('lastProjectCategory') || 'All'
+        const categoryList = PROJECT_CARDS.filter((p) => p.category === activeCategory)
+        // "All" ho, ya yeh project us category mein na ho, to poori list
+        const list = categoryList.some((p) => p.id === cardProject?.id) ? categoryList : PROJECT_CARDS
 
-        const currentIndex = PROJECT_CARDS.findIndex((p) => p.id === currentProject.id)
-        const prevProject = currentIndex > 0 ? PROJECT_CARDS[currentIndex - 1] : PROJECT_CARDS[PROJECT_CARDS.length - 1]
-        const nextProject = currentIndex < PROJECT_CARDS.length - 1 ? PROJECT_CARDS[currentIndex + 1] : PROJECT_CARDS[0]
+        const currentIndex = list.findIndex((p) => p.id === cardProject?.id)
+        if (currentIndex === -1) return null
+
+        const total = list.length
+        const prevProject = list[(currentIndex - 1 + total) % total]
+        const nextProject = list[(currentIndex + 1) % total]
 
         const handleNavigateToProject = (id) => {
           if (onSelectProject) onSelectProject(id)
@@ -392,7 +397,7 @@ export default function ProjectDetailPage({
                     {prevProject.title}
                   </h3>
                   <p className="text-[10px] text-stone-500 uppercase tracking-widest font-mono mt-2">
-                    {prevProject.category} / {prevProject.location}
+                    {prevProject.category}
                   </p>
                 </button>
 
@@ -409,7 +414,7 @@ export default function ProjectDetailPage({
                     {nextProject.title}
                   </h3>
                   <p className="text-[10px] text-stone-500 uppercase tracking-widest font-mono mt-2">
-                    {nextProject.category} / {nextProject.location}
+                    {nextProject.category}
                   </p>
                 </button>
               </div>
