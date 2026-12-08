@@ -359,12 +359,13 @@ export default function ProjectDetailPage({
 
       {/* Project Navigation - Next/Previous */}
       {(() => {
-        const currentProject = PROJECTS.find((p) => p.title === title)
+        // Use PROJECT_CARDS for navigation order (matches projects listing page)
+        const currentProject = PROJECT_CARDS.find((p) => p.title === title)
         if (!currentProject) return null
 
-        const currentIndex = PROJECTS.findIndex((p) => p.id === currentProject.id)
-        const prevProject = currentIndex > 0 ? PROJECTS[currentIndex - 1] : PROJECTS[PROJECTS.length - 1]
-        const nextProject = currentIndex < PROJECTS.length - 1 ? PROJECTS[currentIndex + 1] : PROJECTS[0]
+        const currentIndex = PROJECT_CARDS.findIndex((p) => p.id === currentProject.id)
+        const prevProject = currentIndex > 0 ? PROJECT_CARDS[currentIndex - 1] : PROJECT_CARDS[PROJECT_CARDS.length - 1]
+        const nextProject = currentIndex < PROJECT_CARDS.length - 1 ? PROJECT_CARDS[currentIndex + 1] : PROJECT_CARDS[0]
 
         const handleNavigateToProject = (id) => {
           if (onSelectProject) onSelectProject(id)
