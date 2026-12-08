@@ -49,6 +49,7 @@ const resMinzsHeroMobile = P + "TheMinzSMobilerisponsiveimage.png";
 const resVilla303HeroMobile = P + "Villa303Risponsiveimg.webp";
 const houSansargHeroMobile = P + "SansargMobileviewimg.png";
 const resSaurabhGuptaHeroMobile = P + "SaurabhGuptaResidentialHeroMobile.png";
+const comParkQueenHeroMobile = P + "TheParkQueenMobileRisponsiveImage.png";
 
 export interface ProjectCard {
   id: string;
@@ -255,6 +256,7 @@ export const PROJECT_CARDS: ProjectCard[] = [
     location: "Rohtak",
     year: "2023",
     heroImage: comParkQueenHero,
+    mobileHeroImage: comParkQueenHeroMobile,
     cardPosition: "center center",
     heroShowFull: true,
   },
