@@ -41,6 +41,7 @@ import resVilla201d7 from "../assets/projects/res-villa-201d-7.avif";
 import resVilla201d8 from "../assets/projects/res-villa-201d-8.webp";
 import resVilla201d9 from "../assets/projects/res-villa-201d-9.webp";
 import resKangsNew from "../assets/projects/TheKangsJI.png";
+import resKangsGallery from "../assets/TheKangsGallaryImage.png";
 import resVilla361 from "../assets/projects/villa361PDHero20.webp";
 const resVilla361Mobile = "/assets/projects/resVilla361HeroMobile.png";
 import resVilla3612 from "../assets/projects/res-villa-361-2.avif";
@@ -337,7 +338,8 @@ export const PROJECTS: Project[] = [
       execution: "We worked closely with local kiln operators to procure brick batches with specific organic color variations. The landscape planning uses native, low-water plants to blend the estate seamlessly into the wider agricultural canvas."
     },
     images: [
-      resKangsNew
+      resKangsNew,
+      resKangsGallery
     ]
   },
   {
