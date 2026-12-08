@@ -2,15 +2,14 @@
 // Used by Projects page and Home "Selected Works" section.
 // Full gallery images stay in data.ts (loaded only when a project detail page opens).
 
-// Desktop hero images (src/assets se bundle hoti hain)
-import maisonElanHero from "../assets/projects/MaisonElanSliderimage.webp";
+// Desktop hero images
+import maisonElanCard from "../assets/projects/MaisonElan.png";
 import houSansargHero from "/assets/projects/Sansarg1.png";
-// Villa 58 card: landscape image (public/assets se) — purani Villa58heroimg.webp portrait thi, isliye cut / blue patti aa rahi thi
 const resVilla58Hero = "/assets/Villa58Heroimage.png";
 import resVilla201dHero from "../assets/projects/res-villa-201d-hd3.webp";
-import resKangsHero from "../assets/projects/TheKangs2.webp";
+import resKangsCard from "../assets/projects/TheKangsJI.png";
 import resVilla361Hero from "../assets/projects/villa361PDHero20.webp";
-import resSupreetHero from "../assets/projects/Lt.ColSupreetSinghHome.webp";
+import resSupreetHero from "../assets/Col.SupreetResidence.png";
 import schOakwoodHero from "../assets/projects/OAKWODDSCHOOL1.webp";
 import panchkulaHero from "../assets/PanchkulaHousing.webp";
 import hou3PMDCHero from "../assets/projects/3PMDCPanchkula.webp";
@@ -19,26 +18,23 @@ import comDevraArchHero from "../assets/projects/DevraArchitects.png";
 import comFortofinoHero from "../assets/projects/com-fortofino-1.avif";
 const comTallTreeManaliHero = "/assets/projects/TheManaliTreeHeroimg.png";
 const comTallTreeManaliCard = "/assets/projects/TallTreeManaliProjImg.png";
-const comParkQueenHero = "/assets/TheQueenPrkHome.png";
+import comParkQueenHero from "../assets/TheParkQueen.png";
 const comYorkBuildersHero = "/assets/projects/YORKBUILDERSHomeimg.png";
-const comYorkBuildersMobileHero = "/assets/YORKBUILDERSMobilerisHero.png";
-// Gill's Farmhouse: nayi image (data.ts wali same file) -> detail page aur Projects card dono pe same
 const fhGillsHero = "/assets/GillFarmhouseNeww.png";
 const fhGillsMobileHero = "/assets/GillFarmhouseMobilerisHero.png";
 import hosCgHero from "../assets/projects/hos-cg-1.avif";
 import hplHero from "../assets/projects/HPL.webp";
 import res121122Hero from "../assets/projects/121&122Hero.png";
-// 121 & 122 ka Projects page card image (public/assets/Villa121&122Proj.png)
 const res121122Card = "/assets/Villa121&122Proj.png";
-import resMidhasHero from "../assets/projects/THEMidhasHero.webp";
-const resMinzsHero = "/assets/TheMinzHousehero.png";
+import resMidhasHero from "../assets/TheMidhaJIIHeriImage.png";
+// Minz hero image (file ka asli naam apostrophe ke saath)
+import resMinzsHero from "../assets/TheMinz'sHeroImage.png";
 import resVilla303Hero from "../assets/projects/Villa303HeroSlider.webp";
 import resSaurabhGuptaHero from "../assets/projects/SaurabhGuptaResidentialHero.png";
 import fhNagraHero from "../assets/projects/fh-nagra-1.avif";
-import schJpHero from "../assets/projects/sch-jp-3.avif";
+import schJpHero from "../assets/JPInternationalSchoolHero.png";
 
-// Mobile hero images: public/assets/projects/ se seedhe URL (build crash nahi hota,
-// space ya & wale naam bhi chalte hain). Files public/assets/projects/ mein honi chahiye.
+// Mobile hero images (public/assets/projects/)
 const P = "/assets/projects/";
 const maisonElanHeroMobile = P + "MaisonElanMobileImage.png";
 const resVilla361HeroMobile = P + "resVilla361HeroMobile.png";
@@ -62,14 +58,12 @@ export interface ProjectCard {
   year: string;
   heroImage: string;
   mobileHeroImage?: string;
-  cardImage?: string; // Projects page card pe alag image (hero ki jagah), optional
-  cardMirror?: boolean; // true = card pe poori image, bachi jagah usi image ki mirror copy se bhari (crop/patti nahi)
+  cardImage?: string;
+  cardMirror?: boolean;
   cardAspectRatio?: string;
   cardPosition?: string;
-  cardFit?: "cover" | "contain"; // "contain" = poori image dikhe, crop nahi (card pe)
-  cardBg?: string; // "contain" ke bars ka background color
-  // Detail page ka desktop hero poori screen bhare, building poori dikhe (beech mein asli image,
-  // dono side mirror copy). Card pe iska koi asar nahi hota.
+  cardFit?: "cover" | "contain";
+  cardBg?: string;
   heroShowFull?: boolean;
 }
 
@@ -91,12 +85,9 @@ export const PROJECT_CARDS: ProjectCard[] = [
     year: "2024",
     heroImage: res121122Hero,
     mobileHeroImage: res121122HeroMobile,
-    // FIX: card pe 4:3 padded image -> card ki height baaki cards (Villa 361, UNWALLED) jaisi,
-    // aur ghar poora dikhega (koi corner / top / bottom cut nahi).
     cardImage: res121122Card,
     cardAspectRatio: "4 / 3",
     cardPosition: "center center",
-    // Detail page ka desktop hero poori screen bhare aur ghar poora dikhe (beech mein asli image, dono side mirror copy)
     heroShowFull: true,
   },
   {
@@ -125,7 +116,6 @@ export const PROJECT_CARDS: ProjectCard[] = [
     year: "2026",
     heroImage: hou3PMDCHero,
     mobileHeroImage: hou3PMDCHeroMobile,
-    // FIX: card pe portrait wali image (poori width dikhti hai) -> koi side se cut nahi, koi khaali jagah nahi
     cardImage: hou3PMDCHeroMobile,
     cardPosition: "center center",
   },
@@ -143,8 +133,10 @@ export const PROJECT_CARDS: ProjectCard[] = [
     category: "Residential",
     location: "Omaxe, New Chandigarh",
     year: "2025",
-    heroImage: maisonElanHero,
+    heroImage: maisonElanCard,
+    cardImage: maisonElanCard,
     mobileHeroImage: maisonElanHeroMobile,
+    heroShowFull: true,
   },
   {
     id: "sansarg",
@@ -178,7 +170,10 @@ export const PROJECT_CARDS: ProjectCard[] = [
     category: "Residential",
     location: "DLF, New Chandigarh",
     year: "2025",
-    heroImage: resKangsHero,
+    heroImage: resKangsCard,
+    cardImage: resKangsCard,
+    cardMirror: true,
+    heroShowFull: true,
   },
   {
     id: "col-supreet",
@@ -188,6 +183,7 @@ export const PROJECT_CARDS: ProjectCard[] = [
     year: "2023",
     heroImage: resSupreetHero,
     mobileHeroImage: resSupreetHeroMobile,
+    heroShowFull: true,
   },
   {
     id: "the-midhas",
@@ -205,12 +201,7 @@ export const PROJECT_CARDS: ProjectCard[] = [
     year: "2024",
     heroImage: resMinzsHero,
     mobileHeroImage: resMinzsHeroMobile,
-    // FIX: TheMinzgrid.png + contain + sky-blue bg hata diya (upar/neeche blur wahi se aa raha tha).
-    // Ab card pe seedha hero image cover mein dikhegi.
     cardPosition: "center center",
-    // Detail page ka desktop hero poori screen bhare aur ghar poora dikhe
-    // (beech mein asli image, dono side mirror copy) -> upar/neeche se cut nahi hoga
-    heroShowFull: true,
   },
   {
     id: "saurabh-gupta-residential",
@@ -256,7 +247,6 @@ export const PROJECT_CARDS: ProjectCard[] = [
     year: "2025",
     heroImage: comTallTreeManaliHero,
     cardImage: comTallTreeManaliCard,
-    // FIX: poori image dikhegi, koi side se cut nahi; bachi jagah mirror se bhar jayegi
     cardMirror: true,
   },
   {
@@ -266,10 +256,7 @@ export const PROJECT_CARDS: ProjectCard[] = [
     location: "Rohtak",
     year: "2023",
     heroImage: comParkQueenHero,
-    // FIX: card pe ab cover (kaali patti nahi). 16:9 image 4:3 card mein cover hone par
-    // building poori dikhti hai, sirf side ke palm trees thode kat'te hain.
     cardPosition: "center center",
-    // Detail page ka hero poori screen bhare aur building poori dikhe (scroll nahi)
     heroShowFull: true,
   },
   {

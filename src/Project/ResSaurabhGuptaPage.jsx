@@ -1,7 +1,7 @@
 import ProjectDetailPage from '../pages/ProjectDetailPage'
 import heroImg from '../../assets/projects/SaurabhGuptaResidentialHero.png'
 import heroImgMobile from '/assets/projects/SaurabhGuptaResidentialHeroMobile.png'
-import img2 from '../../assets/projects/SaurabhGuptaResidential2.jpg'
+import img2 from '../../assets/SaurabhGuptaResidentialSecondImage.png'
 
 export default function ResSaurabhGuptaPage({ onNavigate, onSelectProject }) {
   return (

@@ -1,6 +1,6 @@
 import ProjectDetailPage from '../pages/ProjectDetailPage'
-import heroImg from '../../assets/projects/TheKangsHeroImage.png'
-import heroImgMobile from '../../assets/projects/TheKangsMobileimage.png'
+import heroImg from '../../assets/projects/TheKangsJI.png'
+import heroImgMobile from '../../assets/projects/TheKangsJI.png'
 
 export default function ResKangsPage({ onNavigate, onSelectProject }) {
   return (

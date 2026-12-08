@@ -40,7 +40,7 @@ import resVilla201d6 from "../assets/projects/res-villa-201d-6.avif";
 import resVilla201d7 from "../assets/projects/res-villa-201d-7.avif";
 import resVilla201d8 from "../assets/projects/res-villa-201d-8.webp";
 import resVilla201d9 from "../assets/projects/res-villa-201d-9.webp";
-import resKangsNew from "../assets/projects/TheKangs2.webp";
+import resKangsNew from "../assets/projects/TheKangsJI.png";
 import resVilla361 from "../assets/projects/villa361PDHero20.webp";
 const resVilla361Mobile = "/assets/projects/resVilla361HeroMobile.png";
 import resVilla3612 from "../assets/projects/res-villa-361-2.avif";
@@ -51,7 +51,7 @@ import resVilla3616 from "../assets/projects/res-villa-361-6.avif";
 import resVilla3617 from "../assets/projects/res-villa-361-7.avif";
 import resVilla3618 from "../assets/projects/res-villa-361-8.avif";
 import resVilla3619 from "../assets/projects/res-villa-361-9.avif";
-import resSupreet from "../assets/projects/Lt.ColSupreetSinghHome.webp";
+import resSupreet from "../assets/Col.SupreetResidence.png";
 import resSupreet2 from "../assets/projects/Lt.ColSupreetSingh.webp";
 import resSupreet3 from "../assets/projects/Lt.ColSupreetSingh1.webp";
 import schMsSchool from "../assets/projects/sch-ms-school-a.avif";
@@ -113,7 +113,7 @@ const comTallTreeManali2 = "/assets/projects/ThemanaliTree1.png";
 const comTallTreeManali3 = "/assets/projects/ThemanaliTree2.png";
 const comTallTreeManali4 = "/assets/projects/TheMnalaiTree3.png";
 
-const comParkQueen1 = "/assets/TheQueenPrkHome.png";
+import comParkQueen1 from "../assets/TheParkQueen.png";
 const comParkQueen2 = "/assets/TheQueenPark.png";
 const comParkQueen3 = "/assets/TheQueenPark1.png";
 const comParkQueen4 = "/assets/TheQueenPark2.png";
@@ -157,12 +157,12 @@ import res121122Hero from "../assets/projects/121&122Hero.png";
 import res121122_2 from "../assets/projects/121&122-2.png";
 import res121122_3 from "../assets/projects/121&122-3.png";
 
-import resMidhas from "../assets/projects/THEMidhasHero.webp";
+import resMidhas from "../assets/TheMidhaJIIHeriImage.png";
 import resMidhas2 from "../assets/projects/MIDHAJI1.webp";
 import resMidhas3 from "../assets/projects/MIDHAJI2.webp";
 import resMidhas4 from "../assets/projects/MIDHAJI3.webp";
 
-const resMinzsHero = "/assets/TheMinzHousehero.png";
+import resMinzsHero from "../assets/TheMinz'sHeroImage.png";
 import resMinzs1 from "../assets/projects/TheMinz1.png";
 import resMinzs2 from "../assets/projects/TheMinz2.png";
 import resMinzs3 from "../assets/projects/TheMinz3.png";
@@ -173,7 +173,7 @@ import resMinzs7 from "../assets/projects/TheMinz7.png";
 import resMinzs8 from "../assets/projects/TheMinz8.png";
 
 import resSaurabhGuptaHero from "../assets/projects/SaurabhGuptaResidentialHero.png";
-import resSaurabhGupta2 from "../assets/projects/SaurabhGuptaResidential2.jpg";
+import resSaurabhGupta3 from "../assets/SaurabhGuptaResidentialSecondImage.png";
 
 import resVilla303Hero from "../assets/projects/Villa303HeroSlider.webp";
 import resVilla3031 from "../assets/projects/res-villa-303-1.webp";
@@ -195,10 +195,10 @@ import fhNagra3 from "../assets/projects/fh-nagra-3.avif";
 
 import schJp1 from "../assets/projects/sch-jp-1.avif";
 import schJp2 from "../assets/projects/sch-jp-2.avif";
-import schJp3 from "../assets/projects/sch-jp-3.avif";
+import schJp3 from "../assets/JPInternationalSchoolHero.png";
 import schOakwood from "../assets/projects/OAKWODDSCHOOL1.webp";
 
-import maisonElan1 from "../assets/projects/MaisonElan1.webp";
+import maisonElan1 from "../assets/projects/MaisonElan.png";
 import maisonElan2 from "../assets/projects/MaisonElan2.webp";
 import maisonElanMobile from "../assets/projects/MaisonElanSliderMobileImage.png";
 
@@ -745,7 +745,7 @@ export const PROJECTS: Project[] = [
       lightVentilation: "Well-planned openings ensure natural light and cross-ventilation throughout the residence.",
       execution: "Thoughtful design execution balancing aesthetics with practical living requirements."
     },
-    images: [resSaurabhGupta2]
+    images: [resSaurabhGupta3]
   },
   {
     id: "nagra-farmhouse",

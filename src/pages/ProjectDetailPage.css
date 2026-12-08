@@ -644,3 +644,10 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Desktop hero: image upar se cut na ho (J P International center mein rahe) */
+@media (min-width: 769px) {
+  .proj-hero__img:not([alt="J P International"]) {
+    object-position: center top !important;
+  }
+}

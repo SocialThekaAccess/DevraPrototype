@@ -1,5 +1,5 @@
 import ProjectDetailPage from '../pages/ProjectDetailPage'
-import heroImg from '../../assets/projects/Lt.ColSupreetSinghHome.webp'
+import heroImg from '../../assets/Col.SupreetResidence.png'
 import heroImgMobile from '../../assets/projects/ColSupreetJiMobilerisponsiveimg.png'
 import img1 from '../../assets/projects/Lt.ColSupreetSingh.webp'
 import img2 from '../../assets/projects/Lt.ColSupreetSingh1.webp'

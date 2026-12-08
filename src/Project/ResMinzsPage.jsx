@@ -1,4 +1,5 @@
 import ProjectDetailPage from '../pages/ProjectDetailPage'
+import minzHero from "../../assets/TheMinz'sHeroImage.png"
 import img1 from '../../assets/projects/TheMinzHero.png'
 import img2 from '../../assets/projects/TheMinz1.png'
 import img3 from '../../assets/projects/TheMinz2.png'
@@ -8,9 +9,6 @@ import img6 from '../../assets/projects/TheMinz5.png'
 import img7 from '../../assets/projects/TheMinz6.png'
 import img8 from '../../assets/projects/TheMinz7.png'
 import img9 from '../../assets/projects/TheMinz8.png'
-
-// Nayi 16:9 hero image (public/assets/TheMinzHousehero.png)
-const minzHero = '/assets/TheMinzHousehero.png'
 
 export default function ResMinzsPage({ onNavigate, onSelectProject }) {
   return (
