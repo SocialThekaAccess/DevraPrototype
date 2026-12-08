@@ -200,7 +200,7 @@ import schOakwood from "../assets/projects/OAKWODDSCHOOL1.webp";
 
 import maisonElan1 from "../assets/projects/MaisonElan.png";
 import maisonElan2 from "../assets/projects/MaisonElan2.webp";
-import maisonElanMobile from "../assets/projects/MaisonElanSliderMobileImage.png";
+import maisonElanMobile from "../assets/projects/MaisonElanMobileImage.png";
 
 export const PROJECTS: Project[] = [
   {
