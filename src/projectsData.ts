@@ -164,7 +164,7 @@ export const PROJECT_CARDS: ProjectCard[] = [
     year: "2022",
     heroImage: resVilla201dHero,
   },
-  {
+    {
     id: "the-kangs",
     title: "The Kangs",
     category: "Residential",
@@ -173,7 +173,6 @@ export const PROJECT_CARDS: ProjectCard[] = [
     heroImage: resKangsCard,
     cardImage: resKangsCard,
     cardMirror: true,
-    heroShowFull: true,
   },
   {
     id: "col-supreet",

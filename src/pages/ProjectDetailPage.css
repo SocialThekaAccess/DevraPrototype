@@ -651,3 +651,10 @@
     object-position: center top !important;
   }
 }
+
+@media (min-width: 769px) {
+  .proj-hero__img[alt="The Kangs"] {
+    object-fit: contain !important;
+    object-position: center center !important;
+  }
+}

@@ -7,6 +7,9 @@ import { PROJECTS } from '../data'
 import { PROJECT_CARDS } from '../projectsData'
 import './ProjectDetailPage.css'
 
+// The Kangs side mirror: number bada = kinare ki patli patti, chhota = chaudi patti
+const KANGS_STRIP_WIDTH = '667%'
+
 export default function ProjectDetailPage({
   title,
   location,
@@ -98,6 +101,9 @@ export default function ProjectDetailPage({
   // Screen bahut tall/narrow ho (ratio < 1.7) to normal cover chalega.
   const useContainHero = !!cardProject?.heroShowFull && !isMobile && isWideViewport
 
+  // The Kangs: poori image beech mein, side mein sirf kinare ke pedon ka mirror
+  const useKangsHero = title === 'The Kangs' && !isMobile && isWideViewport
+
   const openLightbox = (index) => {
     setCurrentImageIndex(index)
     setLightboxOpen(true)
@@ -124,6 +130,26 @@ export default function ProjectDetailPage({
     />
   )
 
+  // The Kangs ke left/right side ka mirror hissa
+  const kangsSide = (side) => (
+    <div style={{ flex: 1, position: 'relative', overflow: 'hidden', transform: 'scaleX(-1)' }}>
+      <img
+        src={displayHeroImg}
+        alt=""
+        aria-hidden="true"
+        decoding="async"
+        style={{
+          position: 'absolute',
+          top: 0,
+          [side]: 0,
+          width: KANGS_STRIP_WIDTH,
+          maxWidth: 'none',
+          height: '100%',
+        }}
+      />
+    </div>
+  )
+
   return (
     <div className="proj-page">
       <Helmet>
@@ -138,7 +164,19 @@ export default function ProjectDetailPage({
 
       <section className="proj-hero">
         <div className="proj-hero__img-wrapper">
-          {useContainHero ? (
+          {useKangsHero ? (
+            <div style={{ display: 'flex', width: '100%', height: '100%', overflow: 'hidden' }}>
+              {kangsSide('left')}
+              <img
+                src={displayHeroImg}
+                alt={title}
+                fetchPriority="high"
+                decoding="async"
+                style={{ height: '100%', width: 'auto', maxWidth: 'none', flexShrink: 0 }}
+              />
+              {kangsSide('right')}
+            </div>
+          ) : useContainHero ? (
             <div
               style={{
                 display: 'flex',
