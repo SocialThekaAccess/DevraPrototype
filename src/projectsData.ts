@@ -36,7 +36,7 @@ import schJpHero from "../assets/JPInternationalSchoolHero.png";
 
 // Mobile hero images (public/assets/projects/)
 const P = "/assets/projects/";
-const maisonElanHeroMobile = P + "MaisonElanMobileImage.png";
+const maisonElanHeroMobile = P + "MaisonElanMobileImageeee.png";
 const resVilla361HeroMobile = P + "resVilla361HeroMobile.png";
 const resSupreetHeroMobile = P + "ColSupreetJiMobilerisponsiveimg.png";
 const schOakwoodHeroMobile = P + "TheOakwoodSchoolMobilerisponsiveimg.png";
