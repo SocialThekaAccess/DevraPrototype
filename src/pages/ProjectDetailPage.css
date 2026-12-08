@@ -658,3 +658,13 @@
     object-position: center center !important;
   }
 }
+
+/* The Kangs gallery: image poori dikhe, cut na ho */
+.proj-gallery__cell:has(img[alt^="The Kangs"]) {
+  aspect-ratio: auto;
+  align-self: start;
+}
+
+.proj-gallery__img[alt^="The Kangs"] {
+  height: auto;
+}

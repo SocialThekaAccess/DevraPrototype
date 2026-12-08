@@ -1,7 +1,7 @@
 import ProjectDetailPage from '../pages/ProjectDetailPage'
 import heroImg from '../../assets/projects/TheKangsJI.png'
 import heroImgMobile from '../../assets/projects/TheKangsJI.png'
-import galleryImg1 from '../../assets/TheKangsGallaryImage.png'
+import galleryImg1 from '../../assets/projects/TheKangsGallaryImagee.png'
 
 export default function ResKangsPage({ onNavigate, onSelectProject }) {
   return (
@@ -20,7 +20,7 @@ export default function ResKangsPage({ onNavigate, onSelectProject }) {
       heroImageMobile={heroImgMobile}
       heroAspectRatio="16 / 9"
       heroObjectPosition="center center"
-      images={[heroImg, galleryImg1]}
+      images={[galleryImg1]}
     />
   )
 }

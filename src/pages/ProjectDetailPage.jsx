@@ -104,6 +104,10 @@ export default function ProjectDetailPage({
   // The Kangs: poori image beech mein, side mein sirf kinare ke pedon ka mirror
   const useKangsHero = title === 'The Kangs' && !isMobile && isWideViewport
 
+  // The Kangs gallery: sirf ek image, slider size mein
+  const useKangsSingle = title === 'The Kangs' && galleryImages.length === 1
+  const wideGallery = isWideViewport && !isMobile
+
   const openLightbox = (index) => {
     setCurrentImageIndex(index)
     setLightboxOpen(true)
@@ -130,11 +134,11 @@ export default function ProjectDetailPage({
     />
   )
 
-  // The Kangs ke left/right side ka mirror hissa
-  const kangsSide = (side) => (
+  // The Kangs ke left/right side ka mirror hissa (hero aur gallery dono ke liye)
+  const kangsSide = (side, src) => (
     <div style={{ flex: 1, position: 'relative', overflow: 'hidden', transform: 'scaleX(-1)' }}>
       <img
-        src={displayHeroImg}
+        src={src}
         alt=""
         aria-hidden="true"
         decoding="async"
@@ -166,7 +170,7 @@ export default function ProjectDetailPage({
         <div className="proj-hero__img-wrapper">
           {useKangsHero ? (
             <div style={{ display: 'flex', width: '100%', height: '100%', overflow: 'hidden' }}>
-              {kangsSide('left')}
+              {kangsSide('left', displayHeroImg)}
               <img
                 src={displayHeroImg}
                 alt={title}
@@ -174,7 +178,7 @@ export default function ProjectDetailPage({
                 decoding="async"
                 style={{ height: '100%', width: 'auto', maxWidth: 'none', flexShrink: 0 }}
               />
-              {kangsSide('right')}
+              {kangsSide('right', displayHeroImg)}
             </div>
           ) : useContainHero ? (
             <div
@@ -266,23 +270,50 @@ export default function ProjectDetailPage({
         </div>
       </section>
 
-      {galleryImages.length > 1 && (
-        <section className={`proj-gallery${galleryImages.length <= 2 ? ' proj-gallery--small' : ''}`}>
-          {galleryImages.map((image, index) => (
-            <div key={index} className="proj-gallery__cell" onClick={() => openLightbox(index)}>
-              <img
-                src={image}
-                alt={`${title} image ${index + 1}`}
-                className="proj-gallery__img"
-                loading="lazy"
-                referrerPolicy="no-referrer"
-              />
-              <div className="proj-gallery__overlay">
-                <span className="proj-gallery__view-text">View Full Image</span>
-              </div>
-            </div>
-          ))}
+      {useKangsSingle ? (
+        <section
+          onClick={() => openLightbox(0)}
+          style={{
+            display: 'flex',
+            width: '100%',
+            height: wideGallery ? 'calc(100svh - 80px)' : 'auto',
+            overflow: 'hidden',
+            cursor: 'pointer',
+          }}
+        >
+          {wideGallery && kangsSide('left', galleryImages[0])}
+          <img
+            src={galleryImages[0]}
+            alt={`${title} image 1`}
+            style={{
+              display: 'block',
+              width: wideGallery ? 'auto' : '100%',
+              height: wideGallery ? '100%' : 'auto',
+              maxWidth: 'none',
+              flexShrink: 0,
+            }}
+          />
+          {wideGallery && kangsSide('right', galleryImages[0])}
         </section>
+      ) : (
+        galleryImages.length > 1 && (
+          <section className={`proj-gallery${galleryImages.length <= 2 ? ' proj-gallery--small' : ''}`}>
+            {galleryImages.map((image, index) => (
+              <div key={index} className="proj-gallery__cell" onClick={() => openLightbox(index)}>
+                <img
+                  src={image}
+                  alt={`${title} image ${index + 1}`}
+                  className="proj-gallery__img"
+                  loading="lazy"
+                  referrerPolicy="no-referrer"
+                />
+                <div className="proj-gallery__overlay">
+                  <span className="proj-gallery__view-text">View Full Image</span>
+                </div>
+              </div>
+            ))}
+          </section>
+        )
       )}
 
       {/* Lightbox: document.body mein portal, taaki koi parent usse cut na kare */}
