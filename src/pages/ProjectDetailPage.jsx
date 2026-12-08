@@ -391,7 +391,7 @@ export default function ProjectDetailPage({
                     {prevProject.title}
                   </h3>
                   <p className="text-[10px] text-stone-500 uppercase tracking-widest font-mono mt-2">
-                    {prevProject.category}
+                    {prevProject.category} / {prevProject.location}
                   </p>
                 </button>
 
@@ -408,7 +408,7 @@ export default function ProjectDetailPage({
                     {nextProject.title}
                   </h3>
                   <p className="text-[10px] text-stone-500 uppercase tracking-widest font-mono mt-2">
-                    {nextProject.category}
+                    {nextProject.category} / {nextProject.location}
                   </p>
                 </button>
               </div>
