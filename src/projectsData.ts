@@ -71,15 +71,6 @@ export interface ProjectCard {
 
 export const PROJECT_CARDS: ProjectCard[] = [
   {
-    id: "saurabh-gupta-residential",
-    title: "Saurabh Gupta Residential",
-    category: "Residential",
-    location: "Rohtak",
-    year: "2025",
-    heroImage: resSaurabhGuptaHero,
-    mobileHeroImage: resSaurabhGuptaHeroMobile,
-  },
-  {
     id: "villa-361",
     title: "Villa 361",
     category: "Residential",
@@ -87,6 +78,15 @@ export const PROJECT_CARDS: ProjectCard[] = [
     year: "2024",
     heroImage: resVilla361Hero,
     mobileHeroImage: resVilla361HeroMobile,
+  },
+  {
+    id: "villa-303",
+    title: "Villa 303",
+    category: "Residential",
+    location: "PH-1 Cassia, New Chandigarh",
+    year: "2023",
+    heroImage: resVilla303Hero,
+    mobileHeroImage: resVilla303HeroMobile,
   },
   {
     id: "121-122",
@@ -102,6 +102,15 @@ export const PROJECT_CARDS: ProjectCard[] = [
     heroShowFull: true,
   },
   {
+    id: "saurabh-gupta-residential",
+    title: "Saurabh Gupta Residential",
+    category: "Residential",
+    location: "Rohtak",
+    year: "2025",
+    heroImage: resSaurabhGuptaHero,
+    mobileHeroImage: resSaurabhGuptaHeroMobile,
+  },
+  {
     id: "unwalled-housing",
     title: "UNWALLED",
     category: "Residential",
@@ -109,15 +118,6 @@ export const PROJECT_CARDS: ProjectCard[] = [
     year: "2026",
     heroImage: houUnwalledHero,
     mobileHeroImage: houUnwalledHeroMobile,
-  },
-  {
-    id: "villa-303",
-    title: "Villa 303",
-    category: "Residential",
-    location: "PH-1 Cassia, New Chandigarh",
-    year: "2023",
-    heroImage: resVilla303Hero,
-    mobileHeroImage: resVilla303HeroMobile,
   },
   {
     id: "3p-mdc-panchkula",
