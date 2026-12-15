@@ -1,4 +1,4 @@
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect } from "react";
 import { motion, AnimatePresence } from "motion/react";
 import { PROJECT_CARDS } from "../projectsData";
 import SEOMeta from "../components/SEOMeta";
@@ -96,6 +96,38 @@ export default function Projects({ onNavigate, onSelectProject }: ProjectsProps)
   const [activeHover, setActiveHover] = useState<string | null>(null);
   const hoverTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
+  // Filter bar: scroll karne par navbar ke neeche fix ho jata hai
+  const filterSlotRef = useRef<HTMLDivElement>(null);
+  const filterBarRef = useRef<HTMLDivElement>(null);
+  const [isStuck, setIsStuck] = useState(false);
+  const [navHeight, setNavHeight] = useState(80);
+  const [barHeight, setBarHeight] = useState<number>();
+
+  useEffect(() => {
+    const update = () => {
+      const slot = filterSlotRef.current;
+      const bar = filterBarRef.current;
+      if (!slot || !bar) return;
+
+      // navbar ki asli height naapo (na mile to 80px)
+      const nav = document.querySelector("header") || document.querySelector("nav");
+      const bottom = nav ? nav.getBoundingClientRect().bottom : 0;
+      const offset = bottom > 0 && bottom < 200 ? bottom : 80;
+
+      setNavHeight(offset);
+      setBarHeight(bar.offsetHeight);
+      setIsStuck(slot.getBoundingClientRect().top <= offset);
+    };
+
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      window.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, []);
+
   const handleMouseEnter = (id: string) => {
     if (hoverTimerRef.current) clearTimeout(hoverTimerRef.current);
     hoverTimerRef.current = setTimeout(() => setActiveHover(id), 500);
@@ -136,7 +168,7 @@ export default function Projects({ onNavigate, onSelectProject }: ProjectsProps)
       <div className="max-w-7xl mx-auto px-6 md:px-12">
         
         {/* Header section */}
-        <div className="border-b border-stone-200 pb-10 mb-12">
+        <div className="border-b border-stone-200 pb-10 mb-8">
           <p className="text-[10px] tracking-[0.3em] uppercase text-stone-500 font-mono font-bold mb-3">
             DEVRA ARCHITECTS // ARCHIVE
           </p>
@@ -148,29 +180,42 @@ export default function Projects({ onNavigate, onSelectProject }: ProjectsProps)
           </p>
         </div>
 
-        {/* Filters bar */}
-        <div id="project-filters" className="flex flex-wrap items-center gap-x-6 gap-y-3 mb-12">
-          {CATEGORIES.map((category) => {
-            const isActive = selectedCategory === category;
-            return (
-              <button
-                key={category}
-                id={`filter-btn-${category.toLowerCase().replace(" ", "-")}`}
-                onClick={() => setSelectedCategory(category)}
-                className={`text-[11px] uppercase tracking-widest font-sans font-medium py-1.5 transition-all duration-300 relative cursor-pointer hover:text-stone-950 ${
-                  isActive ? "text-stone-950 font-semibold" : "text-stone-400"
-                }`}
-              >
-                {category}
-                {isActive && (
-                  <motion.span
-                    layoutId="category-underline"
-                    className="absolute bottom-0 left-0 w-full h-[1px] bg-stone-950"
-                  />
-                )}
-              </button>
-            );
-          })}
+        {/* Filters bar — scroll karne par navbar ke neeche fix rehta hai */}
+        <div ref={filterSlotRef} className="mb-8" style={{ height: barHeight }}>
+          <div
+            ref={filterBarRef}
+            className={`bg-stone-50 border-b border-stone-200 ${isStuck ? "fixed left-0 right-0 z-30" : ""}`}
+            style={isStuck ? { top: navHeight } : undefined}
+          >
+            <div
+              id="project-filters"
+              className={`flex flex-nowrap md:flex-wrap items-center gap-x-6 gap-y-3 py-4 overflow-x-auto whitespace-nowrap ${
+                isStuck ? "max-w-7xl mx-auto px-6 md:px-12" : ""
+              }`}
+            >
+              {CATEGORIES.map((category) => {
+                const isActive = selectedCategory === category;
+                return (
+                  <button
+                    key={category}
+                    id={`filter-btn-${category.toLowerCase().replace(" ", "-")}`}
+                    onClick={() => setSelectedCategory(category)}
+                    className={`shrink-0 text-[11px] uppercase tracking-widest font-sans font-medium py-1.5 transition-all duration-300 relative cursor-pointer hover:text-stone-950 ${
+                      isActive ? "text-stone-950 font-semibold" : "text-stone-400"
+                    }`}
+                  >
+                    {category}
+                    {isActive && (
+                      <motion.span
+                        layoutId="category-underline"
+                        className="absolute bottom-0 left-0 w-full h-[1px] bg-stone-950"
+                      />
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          </div>
         </div>
 
         {/* Dynamic Grid of Projects */}
