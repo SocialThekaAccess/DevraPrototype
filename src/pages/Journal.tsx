@@ -33,6 +33,9 @@ export default function Journal() {
                           post.summary.toLowerCase().includes(searchQuery.toLowerCase());
     const matchesCategory = selectedCategory === "All" || post.category === selectedCategory;
     return matchesSearch && matchesCategory;
+  }).sort((a, b) => {
+    // Sort by date descending (newest first)
+    return new Date(b.date).getTime() - new Date(a.date).getTime();
   });
 
   const seoTitle = activeArticle 
