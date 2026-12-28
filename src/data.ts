@@ -1959,6 +1959,8 @@ Choosing professional architectural guidance helps businesses develop spaces tha
 If you are planning a new office or exploring commercial architectural possibilities, connect with Devra Architects to discuss your vision.
 
 Create a business space that reflects your brand, supports your people and inspires your future.`
+  },
+  {
     id: "architects-in-chandigarh-designing-homes-for-modern-living",
     title: "Architects in Chandigarh: Designing Homes for Modern Living",
     category: "Home Planning",
@@ -2391,6 +2393,8 @@ The right design approach begins with understanding the family and the plot. Fro
 For homeowners planning a distinctive bungalow in Chandigarh, Mohali or New Chandigarh, the objective should be to create a home that feels elegant today and remains functional in the years ahead.
 
 Planning a premium bungalow? Discuss your residential vision with DEVRA Architects.`
+  },
+  {
     id: "luxury-villa-design-services-chandigarh-plan-to-build",
     title: "Luxury Villa Design Services Chandigarh: From Plan to Build",
     category: "Home Planning",
@@ -2939,6 +2943,8 @@ The strongest results come from understanding the purpose of the building before
 Whether you are planning a new office, renovating a workplace or developing a commercial property in Chandigarh, start with a clear project brief and a practical understanding of how the space will be used.
 
 Planning a commercial or office project? Connect with DEVRA Architects to discuss your architectural requirements.`
+  },
+  {
     id: "modern-elevation-design-architects-chandigarh-facades",
     title: "Modern elevation design architects Chandigarh: Facades That Define Homes and Workspaces",
     category: "Home Planning",
