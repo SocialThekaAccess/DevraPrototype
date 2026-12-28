@@ -936,11 +936,11 @@ Inspiration images are useful, but they are drawn from other plots, other climat
 
 A thorough plot study looks at the following:
 
-• Orientation: Which side faces the sun in summer and winter, and where does the prevailing breeze come from? A villa that ignores orientation will spend its whole life fighting the weather with air conditioning.
+ï¿½ Orientation: Which side faces the sun in summer and winter, and where does the prevailing breeze come from? A villa that ignores orientation will spend its whole life fighting the weather with air conditioning.
 
-• Plot geometry: Corner plots, park-facing plots and narrow, deep plots each demand different planning. A corner plot, for example, offers two street faces and a chance for a strong elevation, but it also brings extra setback rules and privacy challenges.
+ï¿½ Plot geometry: Corner plots, park-facing plots and narrow, deep plots each demand different planning. A corner plot, for example, offers two street faces and a chance for a strong elevation, but it also brings extra setback rules and privacy challenges.
 
-• Local bylaws: Setbacks, ground coverage, permitted height and basement rules differ between Chandigarh, Mohali and Panchkula, and between sectors and private colonies. Your architect should read these rules before drawing a single room, not after the client has fallen in love with a design that cannot be approved.
+ï¿½ Local bylaws: Setbacks, ground coverage, permitted height and basement rules differ between Chandigarh, Mohali and Panchkula, and between sectors and private colonies. Your architect should read these rules before drawing a single room, not after the client has fallen in love with a design that cannot be approved.
 
 Spending a week on this stage feels slow, but it is the cheapest week of the entire project. Every decision that follows rests on it.
 
@@ -1004,11 +1004,11 @@ Rushing the design stage to start construction sooner almost always costs more t
 
 ### Common Mistakes to Avoid
 
-• Choosing by price alone. The lowest fee can become the most expensive decision if drawings are incomplete and the contractor has to improvise.
+ï¿½ Choosing by price alone. The lowest fee can become the most expensive decision if drawings are incomplete and the contractor has to improvise.
 
-• Changing the brief mid-construction. Moving a wall after the slab is cast is costly. Freeze the plan before work begins.
+ï¿½ Changing the brief mid-construction. Moving a wall after the slab is cast is costly. Freeze the plan before work begins.
 
-• Ignoring future needs. A bedroom on the ground floor for ageing parents, a lift shaft provision or space for an extra family member can be easily included at the design stage and very hard to add later.
+ï¿½ Ignoring future needs. A bedroom on the ground floor for ageing parents, a lift shaft provision or space for an extra family member can be easily included at the design stage and very hard to add later.
 
 ### Final Thoughts
 
@@ -1044,13 +1044,13 @@ You will often see lists claiming to name the top architects in Chandigarh. They
 
 When you read any list, ask yourself:
 
-• Does the firm regularly build the kind of project I need?
+ï¿½ Does the firm regularly build the kind of project I need?
 
-• Are the projects shown in the portfolio completed and occupied, or only rendered?
+ï¿½ Are the projects shown in the portfolio completed and occupied, or only rendered?
 
-• Does the work show variety and problem solving, or the same look repeated?
+ï¿½ Does the work show variety and problem solving, or the same look repeated?
 
-• Is the firm active now, with recent work, or relying on projects from many years ago?
+ï¿½ Is the firm active now, with recent work, or relying on projects from many years ago?
 
 "Top" should mean consistently good outcomes for clients like you, and that is something you can test by speaking to people and visiting finished buildings.
 
@@ -1108,15 +1108,15 @@ Commercial architecture is judged by performance, not just appearance. A showroo
 
 Consider what a commercial design must achieve:
 
-• Visibility and footfall. The facade, entrance and signage must work for people passing by on a busy road, not only for a photograph.
+ï¿½ Visibility and footfall. The facade, entrance and signage must work for people passing by on a busy road, not only for a photograph.
 
-• Efficient layouts. Every square foot has a cost. A smart plan increases usable and sellable or lettable area and reduces wasted circulation.
+ï¿½ Efficient layouts. Every square foot has a cost. A smart plan increases usable and sellable or lettable area and reduces wasted circulation.
 
-• Compliance. Fire exits, accessibility, parking, ventilation and structural safety need careful coordination from the start.
+ï¿½ Compliance. Fire exits, accessibility, parking, ventilation and structural safety need careful coordination from the start.
 
-• Flexibility. Businesses change. Offices grow, retail brands rotate and restaurants refresh their concept. A good design allows for partitions, services and layouts to adapt.
+ï¿½ Flexibility. Businesses change. Offices grow, retail brands rotate and restaurants refresh their concept. A good design allows for partitions, services and layouts to adapt.
 
-• Operating cost. Good daylight, efficient air-conditioning design and durable materials lower running costs for many years.
+ï¿½ Operating cost. Good daylight, efficient air-conditioning design and durable materials lower running costs for many years.
 
 When interviewing a practice for a commercial project, ask about their experience with tenant requirements, developer or brand guidelines and phased construction. Ask how they coordinate with consultants for structure, mechanical, electrical, plumbing and fire safety, since commercial buildings depend on all of these working together.
 
@@ -1124,13 +1124,13 @@ When interviewing a practice for a commercial project, ask about their experienc
 
 Not every warning sign is obvious, but these patterns appear often:
 
-• No written scope or agreement. Verbal promises are hard to enforce.
+ï¿½ No written scope or agreement. Verbal promises are hard to enforce.
 
-• Portfolio with only renders. Completed, photographed and occupied buildings are the real evidence.
+ï¿½ Portfolio with only renders. Completed, photographed and occupied buildings are the real evidence.
 
-• Reluctance to share references. If past clients cannot be contacted, ask why.
+ï¿½ Reluctance to share references. If past clients cannot be contacted, ask why.
 
-• Guaranteed approvals or unrealistic timelines. Authorities set their own timelines, and an honest architect says so.
+ï¿½ Guaranteed approvals or unrealistic timelines. Authorities set their own timelines, and an honest architect says so.
 
 ### How to Shortlist and Decide
 
@@ -4533,5 +4533,203 @@ If you would like to discuss a project from first sketch to final handover, the 
     readTime: "5 min read",
     author: "Ar. Rajkumar Devra",
     content: "When people enter a luxury space that feels calm and relaxing, they often credit the furniture or the marble. In reality, the quiet hero is almost always the lighting. Poorly planned lightingï¿½like placing a grid of powerful white LED downlights directly overheadï¿½creates harsh shadows, eye fatigue, and ruins the natural texture of materials.\n\n### 1. Indirect Lighting First\nWe believe in concealing light sources. By placing high-quality warm LED strips inside plaster coves or behind wall wood panels, the light bounces off the ceilings and walls before reaching your eyes. This diffused, indirect light mimics the soft, ambient glow of dusk, immediately signaling the nervous system to relax.\n\n### 2. Layering: Ambient, Task, and Accent\nAn editorial room has depth. We achieve this by layering lights at different heights. Low floor lamps and table lamps establish a cozy ambient level. Recessed task lighting is focused precisely where needed, such as over kitchen counters or reading chairs. Accent lightingï¿½like micro-spots with specialized honeycombed gridsï¿½is used to highlight artwork or stone textures without spilling light onto the surrounding walls.\n\n### 3. The 2700K Warmth Standard\nIn residential design, we strictly use light sources between 2700K and 3000K (warm white). Warm light brings out the natural red, orange, and yellow undertones of wood, copper, and stone, making a house feel secure, intimate, and deeply welcoming in the evening."
+  },
+  {
+    id: "luxury-interior-designer-chandigarh",
+    title: "Why a Luxury Interior Designer Chandigarh Homeowners Hire Should Start Before the Walls Go Up",
+    category: "Home Planning",
+    date: "December 28, 2026",
+    summary: "Why hire a luxury interior designer Chandigarh homeowners can involve early? See how lighting, storage, services and materials are planned before walls are ever built.",
+    readTime: "18 min read",
+    author: "DEVRA Architects",
+    metaTitle: "Luxury Interior Designer Chandigarh: Plan Before You Build Walls",
+    metaDescription: "Why hire a luxury interior designer Chandigarh homeowners can involve early? See how lighting, storage, services and materials are planned before walls are ever built.",
+    content: `A familiar sequence plays out in many new homes. The structure is finished, the plaster has dried, and only then does someone start thinking about interiors. The sofa turns out to be too deep for the living room. The bed lands directly under a beam. A newly painted wall is chased open for one more switch. None of these problems comes from poor taste. They come from poor timing.
+
+Interiors are not a layer applied to a building. They are the way the building is lived in. When architecture and interiors are designed together, rooms feel calm and obvious, as if they could not have been arranged any other way. This article explains what to decide early, and why it matters for your budget, comfort and peace of mind.
+
+### Begin with how you live, not with a mood board
+
+Reference images are useful, but they show how someone else's house looks. A good brief describes how your household behaves. Who wakes first, and does that person need to dress without disturbing anyone? Where do school bags and shoes land? Do you host four guests or forty? Is there a parent who finds stairs difficult? Does anyone work from home and need silence during calls?
+
+A luxury interior designer Chandigarh families work with should ask these questions before discussing marble or veneer. The answers determine room sizes, door positions, storage depth and even where windows should sit. Luxury begins with a house that removes small daily irritations.
+
+### Why the architect and the interior designer need one drawing set
+
+When two teams work separately, their drawings often disagree. The structural column appears in the middle of a planned wardrobe. An air conditioning duct drops the ceiling exactly where a tall artwork was to hang. A bathroom drain sits where the vanity drawers should open.
+
+If you are speaking to architects in Mohali about a new home, ask whether interior layouts will be developed alongside the floor plans. A furnished plan, drawn to scale, is one of the most useful documents you can request. It shows whether there is room to walk around the bed, pull out dining chairs and open appliance doors. Moving a line on paper takes minutes. Moving a brick wall takes money.
+
+### Plan light in layers
+
+Lighting is the element most often left too late. A single fitting in the centre of a ceiling lights the floor and leaves faces in shadow. A considered scheme works in layers:
+
+â€¢ Ambient light for general visibility
+
+â€¢ Task light for cooking, reading, grooming and desk work
+
+â€¢ Accent light for art, texture and architectural features
+
+â€¢ Night light for safe movement on stairs and in passages
+
+Each layer needs wiring, switching and sometimes a recess in the ceiling or joinery. Decide positions before conduits are laid. Daylight belongs in the same conversation. Mark where morning and afternoon sun enter each room, then choose finishes and curtains to suit. A polished dark surface facing harsh western light can become tiring very quickly.
+
+### Hide the services, but do not forget them
+
+The most elegant rooms usually conceal a great deal of equipment: air conditioning units, drains, wiring, routers, speakers, motors for blinds and filters for water. Concealment is successful only when each item can still be reached for repair.
+
+Ask for a coordinated services drawing and access panels that blend into the ceiling or panelling. List every appliance, with its dimensions and power requirement, while the kitchen is still on paper. Include the less glamorous items too, such as an inverter, a washing machine, a dryer and space to hang a mop.
+
+### Design storage as part of the architecture
+
+Storage added afterwards tends to eat into rooms. Storage planned early can sit within wall thickness, under stairs, beside door frames or behind a continuous panel that reads as a calm surface. A concealed door to a store or powder room keeps a formal wall uninterrupted.
+
+Be specific. Count long garments, suitcases, seasonal bedding, festival crockery and the large vessels brought out for family functions. A wardrobe designed around real belongings stays tidy far more easily than one designed around an attractive shutter.
+
+### Choose materials that suit the local climate
+
+The region moves from very hot, dry summers to a humid monsoon and cool winters. Materials expand, contract and absorb moisture. Solid timber and veneer need proper seasoning and sealing. Wet areas need moisture resistant boards and dependable waterproofing. Light coloured, porous stone may stain in a busy kitchen.
+
+Request physical samples and see them together, in your own light, before approving. Ask how each surface is cleaned, whether it can be repaired and whether extra pieces should be kept in reserve. True quality shows five years later, in joints that have stayed tight and surfaces that have aged gracefully.
+
+### Think carefully about new plots and new townships
+
+Owners meeting architects in New Chandigarh are often starting with a clean plot, which is a valuable opportunity. Orientation, courtyard position, window sizes and the link to the garden can all support the interiors from the first sketch.
+
+Devra's published 361 Villa project in New Chandigarh offers a useful illustration. On a corner plot, the design connects the living area to a small courtyard through large windows, while the drawing room opens to the front lawn through sliding doors. The greenery and daylight become part of the interior, something no amount of decoration could add later.
+
+### Spend where the hand and eye rest
+
+A larger budget does not require every surface to compete for attention. Put money first into things that are hard to change: waterproofing, wiring, windows, flooring and well made joinery. Then invest in what you touch daily, such as handles, taps, seating and the mattress. Decorative pieces can arrive gradually.
+
+Ask for an itemised estimate, room by room. It lets you adjust one finish without weakening the whole scheme. Also set a date for freezing each choice, since late changes often affect several trades at once.
+
+### Give kitchens and bathrooms extra attention
+
+These rooms combine water, electricity, ventilation and daily wear in a small space, so mistakes are costly to reverse. In the kitchen, trace the path from storing food to washing, chopping and cooking. Keep the hob, sink and refrigerator within easy reach of each other, with enough counter between them. Decide early whether you need a second utility kitchen for heavy cooking, and give the chimney a short, direct route outside.
+
+Check counter height against the people who cook most. Deep drawers are often easier to use than low shelves, since nothing gets lost at the back. Plug points should sit where appliances will actually stand.
+
+In bathrooms, separate the wet and dry areas wherever space allows. Confirm floor slopes, choose tiles with good grip and place niches so that bottles do not crowd the ledges. If elderly family members will use the room, ask for wider doors, level thresholds and wall reinforcement where grab bars may be fixed later. These details are invisible in a mood board, yet they decide how comfortable a home feels every single morning.
+
+### What to look for before you appoint a studio
+
+Lists of top architects in Chandigarh can help you create a shortlist, but a ranking cannot tell you how a team will treat your project. Visit a completed space if possible. Check how edges meet, whether doors align and whether the rooms feel comfortable as well as photogenic.
+
+Then ask practical questions:
+
+â€¢ Who prepares the furniture, lighting and services drawings?
+
+â€¢ How many design revisions are included?
+
+â€¢ Who checks the work on site, and how often?
+
+â€¢ How are material changes approved and priced?
+
+â€¢ What happens if a defect appears after handover?
+
+### A simple order of decisions
+
+First, write your brief. Second, approve furnished floor plans. Third, settle lighting, electrical, plumbing and air conditioning layouts. Fourth, select materials and detail the joinery. Only then should execution of the finishes begin. Loose furnishings, art and plants can follow once you have lived in the space for a while.
+
+### The takeaway
+
+Beautiful interiors are rarely rescued at the end. They are prepared at the beginning, in drawings, conversations and many small decisions that nobody notices once they are right. If you are about to build or renovate, speak to the Devra Architects team while your walls are still lines on paper.`
+  },
+  {
+    id: "farmhouse-architects-near-chandigarh",
+    title: "How Farmhouse Architects near Chandigarh Design for Heat, Monsoon and Winter",
+    category: "Home Planning",
+    date: "December 28, 2026",
+    summary: "See how farmhouse architects near Chandigarh plan for summer heat, monsoon rain and winter sun, with practical design ideas for farmhouses, villas and workplaces too.",
+    readTime: "20 min read",
+    author: "DEVRA Architects",
+    metaTitle: "Farmhouse Architects near Chandigarh: Climate-Smart Design Guide",
+    metaDescription: "See how farmhouse architects near Chandigarh plan for summer heat, monsoon rain and winter sun, with practical design ideas for farmhouses, villas and workplaces too.",
+    content: `A house can photograph beautifully and still be uncomfortable to live in. The glass wall that looks so generous in February turns the living room into an oven in June. The flat, clean edge above a window lets the monsoon stream straight in. The open lawn seating stays empty because there is no shade until sunset.
+
+Around Chandigarh, a building has to perform through very different seasons. Climate-responsive design is simply the habit of planning for them from the first sketch. It improves comfort, reduces dependence on machines and protects the building itself. Here is how the idea applies to farmhouses, villas and workplaces.
+
+### Read the land before drawing the house
+
+Every site has its own behaviour. Where does the sun rise and set across it in different months? From which side do breezes usually arrive? Where does water collect after heavy rain? Which trees are mature enough to keep? What can a neighbour or passing road see?
+
+Experienced farmhouse architects near Chandigarh should walk the land, commission a level survey and check soil and water conditions before fixing the footprint. On a large plot there is a temptation to place the house in the middle. A position closer to one edge may create a longer, more private garden and give living spaces a better orientation.
+
+Before designing, also confirm what may legally be built on agricultural or farm land. Permitted use, coverage, height and approval requirements vary with location and authority, so verify them for your particular parcel.
+
+### Let orientation do the heavy lifting
+
+As a general principle in North India, north light is soft and steady. South facing openings can be shaded fairly easily in summer, when the sun is high, while admitting low winter sun. West facing walls take the harshest afternoon heat.
+
+This suggests a sensible arrangement. Place frequently used rooms where they receive comfortable light. Use stores, bathrooms, staircases or garages as a buffer on the western side. Where a west view is worth having, protect it with deep recesses, vertical fins, screens or planting.
+
+### Bring back the verandah and the courtyard
+
+Traditional homes in this region understood shade. A deep verandah keeps direct sun and rain away from walls and doors while creating a room that is neither indoors nor outside. It is where morning tea, afternoon naps and evening conversations naturally happen.
+
+A courtyard brings daylight into the centre of a plan and can help air move when openings are placed well. It needs careful drainage, a thought for winter comfort and a plan for dust and insects. Sliding or folding shutters allow the family to open it up or close it down with the season.
+
+### Design roofs and edges for the monsoon
+
+Water finds every weak joint. Projections above windows, a drip groove under each ledge and correct slopes on terraces do quiet but essential work. Rainwater outlets should be generous, accessible and easy to clean.
+
+Around the house, levels must carry water away from the foundations. Permeable paving and planted areas help rain soak into the ground. Rainwater harvesting can be planned at the same stage, along with any mandatory requirements that apply to the plot. Raising the plinth sensibly protects interiors during an unusually heavy spell.
+
+### Use planting as part of the architecture
+
+Landscape is not the decoration added after the painters leave. Deciduous trees on the harsher sides can give shade in summer and let more sun through after shedding in winter. Creepers on a pergola cool a sitting area. A water body can be a lovely focal point, but it needs filtration, safe edges and regular care.
+
+Choose species suited to local conditions, and ask how large each tree will become. Roots and branches planted too close to walls, drains or boundaries create problems later.
+
+### The same thinking for city villas
+
+Plots inside the city or a gated community are tighter, with less freedom to turn the building. Good villa architects Chandigarh homeowners consult will work with setbacks, neighbouring walls and local controls to find light and air. Skylights, internal courts, staggered terraces and high level windows can brighten rooms without sacrificing privacy.
+
+Large glazing deserves special thought. Specify suitable glass, external shading and safe frames, and confirm how the panels will be cleaned. A smaller window in the right place often feels better than a whole wall of glass in the wrong one.
+
+### And for offices, showrooms and hospitality
+
+A workplace has different rhythms from a home. It fills during the hottest hours, carries more equipment and must stay comfortable for people who cannot simply move to another room. When comparing commercial architects Chandigarh businesses should ask how daylight, glare, ventilation and running costs have been considered.
+
+Place desks to receive daylight without reflections on screens. Zone air conditioning so that an empty meeting room is not cooled all day. Shade shopfronts while keeping displays visible. Plan service access so that maintenance does not interrupt customers. These choices shape the working day and the electricity bill for years.
+
+### Build the envelope well
+
+Comfort depends on what you cannot see in a finished photograph. Roof insulation, reflective terrace finishes, cavity or insulated walls, well sealed frames and suitable glazing all reduce unwanted heat. Solar panels need clear, unshaded roof area and a safe route for cables, so reserve both early.
+
+If the budget is limited, put orientation and shading first, since good decisions there cost little on paper. Then protect the roof and waterproofing. Equipment and automation can follow.
+
+### Plan outdoor life around the clock and calendar
+
+A farmhouse is often chosen for its open spaces, so design them with as much care as the rooms. Think about who will use the garden, at what hour and in which month. A winter sitting area needs sun and shelter from cold wind. A summer evening terrace needs shade during the day, moving air and soft lighting. A space for family functions needs firm ground, power points, washrooms nearby and access for caterers that does not cross the private parts of the house.
+
+Privacy matters too. Boundary planting, a change of level or a well placed wall can screen bedrooms and the pool from guests and the road without making the property feel closed.
+
+### Design for the days the house is empty
+
+Many farmhouses are used mainly at weekends, which changes the brief. Choose finishes that tolerate dust and damp. Provide shutters or vents that allow air to move securely, so rooms do not smell musty after a closed week in the monsoon. Make water and power easy to isolate. Think about the caretaker's room, security lighting and where garden tools and pumps will live.
+
+Ask for a maintenance calendar at handover. It should cover clearing roof outlets before the rains, checking sealants, servicing pumps and solar equipment, and pruning trees near the building. A modest routine protects the design far better than occasional large repairs.
+
+### Questions to ask before you hire
+
+Searching for the best architects in Chandigarh will give you many names. The better test is how clearly a studio explains its decisions for your site. Ask these questions:
+
+â€¢ How will the afternoon sun affect the main rooms?
+
+â€¢ Where will rainwater go during a heavy downpour?
+
+â€¢ Which spaces will be comfortable without air conditioning in mild weather?
+
+â€¢ What maintenance will the courtyard, glazing and landscape need?
+
+â€¢ How will the design be checked during construction?
+
+A thoughtful team will answer with sketches, sections and honest trade-offs. A vague promise of a cool and airy house is not enough.
+
+### The takeaway
+
+The most comfortable buildings do not fight the weather. They use shade when it is hot, shed water when it pours and welcome the sun when it is cold. Devra Architects designs farmhouses, villas and commercial spaces, with design-to-build support from its Chandigarh and New Chandigarh practice. Bring your plot details and your wish list, and start the conversation before the first line is fixed.`
   }
 ];
