@@ -26,7 +26,7 @@ export default function Journal() {
     }
   }, [articleId]);
 
-  const categories = ["All", "Home Planning", "Materials", "Lighting"];
+  const categories = ["All", "Home Planning", "Design Process", "Project Planning", "Materials", "Lighting"];
 
   const filteredPosts = BLOG_POSTS.filter((post) => {
     const matchesSearch = post.title.toLowerCase().includes(searchQuery.toLowerCase()) || 
